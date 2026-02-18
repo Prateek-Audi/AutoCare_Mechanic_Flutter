@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "245629533131",
+    "project_id": "autocarmechanic-4a25a",
+    "storage_bucket": "autocarmechanic-4a25a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:245629533131:android:2c4b9f3324e1ed7cf2144e",
+        "android_client_info": {
+          "package_name": "com.lapcare.mechanic"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7GXkORXDgfrMdwgfbNTVCllt-m0FlyoQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
